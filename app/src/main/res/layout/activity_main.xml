@@ -71,6 +71,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:labelFor="@+id/speed_limit_input"
             android:text="Speed Limit (km/h): "
             android:textSize="20sp" />
 
@@ -78,12 +79,13 @@
             android:id="@+id/speed_limit_input"
             android:layout_width="80dp"
             android:layout_height="wrap_content"
+            android:minHeight="48dp"
             android:autofillHints=""
             android:inputType="number"
             android:text="60"
             android:textSize="20sp"
             android:textStyle="bold"
-            tools:ignore="HardcodedText,LabelFor,TouchTargetSizeCheck" />
+            tools:ignore="HardcodedText" />
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
